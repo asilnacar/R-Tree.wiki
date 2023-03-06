@@ -1,0 +1,16 @@
+Denetimli ögrenme, girdi verilerini ve karsilik gelen etiketleri kullanarak bir model gelistirdiginiz makine ögreniminin alt alanidir. Tam tersi ise gözetimsiz ögrenmedir ki girdi verilerinden ögrenme saglanir. Denetimli ögrenmede her örnek, siniflandirma durumunda bir kategori veya etiketi veya regresyon durumunda sayisal bir degeri temsil eden girdi verilerinden ve bir çikti degerinden olusan bir çifttir. Denetimli bir ögrenme algoritmasi, egitim verilerini analiz eder ve yeni örnekleri öngörülen etiketlere veya degerlere eslemek için kullanilabilecek bir çikarim islevi veya bir "model" olusturur. Bir benzetme olarak, bir dizi soru ve bunlara karsilik gelen cevaplari inceleyerek denetimli ögrenmeyi bir konuyu ögrenen bir ögrenciyle karsilastirabilirsiniz. Sorular ve cevaplar arasindaki eslestirmeyi ögrendikten sonra, ögrenci ayni konuda yeni (daha önce hiç görülmemis) sorulara cevaplar verir.  
+
+Agaç tabanli yöntemler model yorumlamasi için basit ve kullanislidir. Karar vermek, verileri arastirmak ve tahminlerde bulunmak için kullanilirlar. Karar agaçlari dogal olarak yorumlanmasi kolaydir. Bir akis semasini okumakta rahat olan herkes bir karar agacini anlama becerisine zaten sahiptir. Ağaçlar sadece Veri Bilimcileri tarafından değil, ayni zamanda örneğin karar vermelerine yardımcı olmak için yöneticiler ve karar vericiler tarafından da kullanılır.
+
+(({library(rpart)
+library(rpart.plot)
+
+str(creditsub)
+
+credit_model <- rpart(formula = default ~ ., 
+                      data = creditsub, 
+                      method = "class")
+
+rpart.plot(x = credit_model, yesno = 2, type = 0, extra = 0)}))
+
+
